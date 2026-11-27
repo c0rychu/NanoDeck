@@ -1,8 +1,10 @@
+<img src="fig/icon.webp" width="128" alt="NanoDeck icon">
+
 # NanoDeck
 
 NanoDeck is a small, native Mac app for the Elgato Stream Deck MK.2.
 
-<!-- TODO: screenshot of the editor and the deck -->
+<img src="fig/nanodeck-app.webp" alt="The NanoDeck editor: the deck in the middle, the selected key's settings on the right">
 
 ## Downloading
 **[Download NanoDeck.dmg](https://github.com/c0rychu/NanoDeck/releases/latest/download/NanoDeck.dmg)** (latest release)
@@ -21,6 +23,10 @@ NanoDeck lives in the menu bar. Choose Edit Layout… there to set up your keys.
 - Switch pages and profiles, and change the deck's brightness.
 - Show a clock.
 - Mute Zoom, or raise your hand (beta). The key shows Zoom's real state: red when you're muted, green when you're live.
+
+Flip the switch on top of the deck to Live, and the deck becomes a small window of its own. Click its keys like the real ones.
+
+<img src="fig/nanodeck-virtual.webp" width="603" alt="The Live deck: a small window showing the Stream Deck's keys, which you can click">
 
 No Stream Deck at hand? The Virtual Deck works on screen, so you can try everything without one.
 
