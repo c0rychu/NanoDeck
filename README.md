@@ -23,6 +23,7 @@ NanoDeck lives in the menu bar. Choose Edit Layout… there to set up your keys.
 - Switch pages and profiles, and change the deck's brightness.
 - Show a clock.
 - Mute Zoom, or raise your hand (beta). The key shows Zoom's real state: red when you're muted, green when you're live.
+- Send a keyboard shortcut, like ⌘K, to the app in front or to one app you choose.
 
 Flip the switch on top of the deck to Live, and the deck becomes a small window of its own. Click its keys like the real ones.
 
@@ -33,7 +34,7 @@ No Stream Deck at hand? The Virtual Deck works on screen, so you can try everyth
 ## Permissions
 NanoDeck only asks for access to USB devices.
 
-The Zoom keys are the one exception. They need Accessibility, to read Zoom's menu and press its buttons. NanoDeck asks only when you press Allow Access on a Zoom key. You can turn it off any time in System Settings ▸ Privacy & Security ▸ Accessibility.
+The Zoom and Send Keystroke keys are the one exception. They need Accessibility: the Zoom keys read Zoom's menu and press its buttons, and Send Keystroke sends your shortcut. NanoDeck asks only when you press Allow Access on one of these keys. You can turn it off any time in System Settings ▸ Privacy & Security ▸ Accessibility.
 
 ## Updating
 NanoDeck doesn't update itself yet. To hear about new versions, click Watch ▸ Custom ▸ Releases at the top of this page.
