@@ -7,7 +7,7 @@ NanoDeck is a small, native Mac app for the Elgato Stream Deck MK.2.
 <img src="fig/nanodeck-app.webp" alt="The NanoDeck editor: the deck in the middle, the selected key's settings on the right">
 
 ## Downloading
-**[Download NanoDeck.dmg](https://github.com/c0rychu/NanoDeck/releases/latest/download/NanoDeck.dmg)** (latest release)
+<!-- **[Download NanoDeck.dmg](https://github.com/c0rychu/NanoDeck/releases/latest/download/NanoDeck.dmg)** (latest release) -->
 
 Open the DMG and drag NanoDeck to Applications. It's signed and notarized by Apple, so it opens without a warning.
 
