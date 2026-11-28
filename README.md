@@ -48,7 +48,17 @@ Open an [issue](https://github.com/c0rychu/NanoDeck/issues). Please include:
 This repo holds releases and issues. The source code isn't public.
 
 ## Uninstalling
-Quit NanoDeck from its menu bar icon, then drag it from Applications to the Trash. Your layouts stay in `~/Library/Containers/page.gwlab.nanodeck`; delete that folder too to remove them.
+1. Quit NanoDeck from its menu bar icon.
+2. Drag NanoDeck from Applications to the Trash.
+3. Delete your layouts and settings. They're all in one folder, which stays when you delete the app:
+   ```sh
+   rm -rf ~/Library/Containers/page.gwlab.nanodeck
+   ```
+   Or in Finder: Go ▸ Go to Folder…, type `~/Library/Containers`, and move `page.gwlab.nanodeck` to the Trash.
+4. If you pressed Allow Access on a Zoom or Send Keystroke key, remove NanoDeck from System Settings ▸ Privacy & Security ▸ Accessibility (select it, then click −). Or:
+   ```sh
+   tccutil reset Accessibility page.gwlab.nanodeck
+   ```
 
 ---
 
